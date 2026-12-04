@@ -1,0 +1,19 @@
+{
+  "name": "prsecutor",
+  "version": "0.1.0",
+  "description": "Who checks the AI? A six-step code review pipeline for AI-written code: lane picker, scoper, specifier, skeptic, auditor, examiner and historian.",
+  "author": {
+    "name": "Wynisco Engineering",
+    "url": "https://github.com/Wynisco-Engineering"
+  },
+  "homepage": "https://github.com/Wynisco-Engineering/prsecutor",
+  "repository": "https://github.com/Wynisco-Engineering/prsecutor",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "ai-review",
+    "pull-requests",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

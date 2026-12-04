@@ -1,0 +1,16 @@
+{
+  "name": "prsecutor",
+  "owner": {
+    "name": "Wynisco Engineering",
+    "url": "https://github.com/Wynisco-Engineering"
+  },
+  "description": "prsecutor: a six-step code review pipeline for AI-written code, as Agent Skills for Claude Code, Codex and Gemini CLI.",
+  "plugins": [
+    {
+      "name": "prsecutor",
+      "source": "./",
+      "description": "Six-step code review pipeline for AI-written code, as Agent Skills.",
+      "version": "0.1.0"
+    }
+  ]
+}

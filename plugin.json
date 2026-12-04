@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prsecutor",
+  "version": "0.1.0",
+  "description": "Who checks the AI? A six-step code review pipeline for AI-written code: lane picker, scoper, specifier, skeptic, auditor, examiner and historian.",
+  "author": { "name": "Wynisco Engineering", "url": "https://github.com/Wynisco-Engineering" },
+  "homepage": "https://github.com/Wynisco-Engineering/prsecutor",
+  "repository": "https://github.com/Wynisco-Engineering/prsecutor",
+  "license": "MIT",
+  "keywords": ["code-review", "ai-review", "pull-requests", "agent-skills"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "prsecutor",
+        "shortDescription": "Six-step review pipeline for AI-written code",
+        "developerName": "Wynisco Engineering",
+        "category": "Coding",
+        "websiteURL": "https://github.com/Wynisco-Engineering/prsecutor",
+        "defaultPrompt": ["Review this branch with prsecutor."],
+        "composerIcon": "./.claude-plugin/icon.png"
+      }
+    }
+  }
+}
